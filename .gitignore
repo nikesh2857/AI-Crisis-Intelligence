@@ -1,0 +1,96 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+backend/venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python logs
+*.log
+logs/
+
+# Python database
+*.db
+*.sqlite3
+
+# ===============================
+# Node / React / Vite
+# ===============================
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# MacOS
+# ===============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===============================
+# VS Code
+# ===============================
+.vscode/*
+!.vscode/extensions.json
+
+# ===============================
+# JetBrains
+# ===============================
+.idea/
+
+# ===============================
+# HuggingFace / AI Models
+# ===============================
+.cache/
+.huggingface/
+~/.cache/huggingface/
+
+# ===============================
+# Coverage / Testing
+# ===============================
+coverage/
+htmlcov/
+.pytest_cache/
+
+# ===============================
+# Build files
+# ===============================
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===============================
+# Temporary files
+# ===============================
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# ===============================
+# OS generated files
+# ===============================
+Thumbs.db
+ehthumbs.db
+Desktop.ini

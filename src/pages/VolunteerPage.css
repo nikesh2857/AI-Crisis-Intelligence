@@ -1,0 +1,568 @@
+/* Volunteer delivery-partner style (CrisisIQ tokens) */
+
+.vdp-page {
+  min-height: 100vh;
+  background: var(--bg-secondary);
+}
+
+.vdp-page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+}
+
+.vdp-head-link {
+  font-size: 13px;
+  padding: 8px 12px;
+}
+
+/* —— Auth —— */
+.vdp-auth {
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px 48px;
+}
+
+.vdp-auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-lg);
+}
+
+.vdp-auth-brand {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.vdp-auth-logo {
+  font-size: 36px;
+  color: var(--accent-moss);
+}
+
+.vdp-auth-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--accent-forest);
+}
+
+.vdp-auth-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.vdp-auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 4px;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+}
+
+.vdp-auth-tab {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.vdp-auth-tab-on {
+  background: var(--bg-card) !important;
+  color: var(--accent-forest) !important;
+  box-shadow: var(--shadow-sm);
+}
+
+.vdp-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vdp-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-top: 10px;
+}
+
+.vdp-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-family: var(--font-body);
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+.vdp-input:focus {
+  outline: none;
+  border-color: rgba(45, 106, 79, 0.45);
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.1);
+}
+
+.vdp-hint {
+  font-size: 12px;
+  color: var(--accent-forest-mid);
+  margin: 4px 0 0;
+  line-height: 1.45;
+}
+
+.vdp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.vdp-chip {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 6px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.vdp-chip-on {
+  background: var(--low-bg);
+  border-color: rgba(45, 106, 79, 0.35);
+  color: var(--accent-forest);
+}
+
+.vdp-err {
+  margin-top: 14px;
+  padding: 10px 12px;
+  background: var(--critical-bg);
+  border-radius: var(--radius-md);
+  color: var(--critical);
+  font-size: 13px;
+}
+
+.vdp-auth-cta {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.vdp-legal {
+  margin-top: 16px;
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.vdp-spin {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: vdp-spin 0.65s linear infinite;
+}
+
+@keyframes vdp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* —— Partner app shell —— */
+.vdp-app {
+  min-height: 100vh;
+  padding-bottom: 88px;
+  background: linear-gradient(180deg, var(--accent-forest) 0%, var(--accent-forest) 120px, var(--bg-secondary) 120px);
+}
+
+.vdp-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px 20px;
+  color: #fff;
+}
+
+.vdp-back {
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.vdp-top-mid {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.vdp-top-logo {
+  font-size: 24px;
+  opacity: 0.95;
+}
+
+.vdp-top-name {
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vdp-top-area {
+  font-size: 12px;
+  opacity: 0.88;
+}
+
+.vdp-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.vdp-icon-btn:disabled {
+  opacity: 0.5;
+}
+
+.vdp-main {
+  padding: 0 16px 24px;
+}
+
+.vdp-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.vdp-banner-n {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--accent-moss);
+}
+
+.vdp-sec-title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--accent-forest);
+  margin: 20px 0 6px;
+}
+
+.vdp-sec-muted {
+  margin-top: 28px;
+  font-size: 15px;
+  opacity: 0.92;
+}
+
+.vdp-sec-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  line-height: 1.45;
+}
+
+.vdp-empty {
+  text-align: center;
+  padding: 28px 16px;
+  color: var(--text-muted);
+  font-size: 14px;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--border);
+}
+
+.vdp-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vdp-stack-dim {
+  opacity: 0.85;
+}
+
+.vdp-skel-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vdp-skel {
+  height: 120px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, var(--surface) 25%, var(--surface-2) 50%, var(--surface) 75%);
+  background-size: 200% 100%;
+  animation: vdp-shimmer 1.3s ease infinite;
+}
+
+@keyframes vdp-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Task card */
+.vdp-task {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.vdp-task-active {
+  border-color: rgba(45, 106, 79, 0.35);
+  box-shadow: var(--shadow-md);
+}
+
+.vdp-task-top {
+  display: flex;
+  gap: 12px;
+}
+
+.vdp-task-icon {
+  font-size: 28px;
+}
+
+.vdp-task-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.vdp-task-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.vdp-task-title {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.vdp-task-loc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.vdp-task-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  font-family: var(--font-mono);
+}
+
+.vdp-task-needs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.vdp-need {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 100px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.vdp-task-actions {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.vdp-btn {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.vdp-btn-primary {
+  background: linear-gradient(165deg, var(--accent-moss), var(--accent-forest));
+  color: #fff;
+}
+
+.vdp-btn-primary:active {
+  transform: scale(0.99);
+}
+
+.vdp-done {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-moss);
+}
+
+/* Bottom nav (Swiggy-style) */
+.vdp-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background: var(--bg-card);
+  border-top: 1px solid var(--border);
+  padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+  z-index: 50;
+  box-shadow: 0 -8px 24px rgba(20, 34, 28, 0.06);
+}
+
+.vdp-nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 4px;
+  border: none;
+  background: none;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-family: var(--font-body);
+  position: relative;
+}
+
+.vdp-nav-on {
+  color: var(--accent-forest) !important;
+}
+
+.vdp-nav-ic {
+  font-size: 20px;
+}
+
+.vdp-nav-badge {
+  position: absolute;
+  top: 4px;
+  right: 50%;
+  transform: translateX(18px);
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 100px;
+  background: var(--accent-moss);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vdp-nav-badge-amber {
+  background: var(--accent-amber);
+}
+
+/* Profile */
+.vdp-profile-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.vdp-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--accent-moss), var(--accent-forest));
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+}
+
+.vdp-profile-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--accent-forest);
+}
+
+.vdp-profile-row {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+.vdp-profile-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.vdp-logout {
+  margin-top: 24px;
+  width: 100%;
+}
